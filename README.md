@@ -174,3 +174,11 @@ requirements:
   base_network: eip155:8453  # Mainnet (production)
   base_testnet: eip155:84532  # Base Sepolia (testing)
 ```
+
+## License
+
+Copyright (C) 2026 Barış Parlan. Licensed under the [GNU Affero General Public License v3.0](LICENSE).
+
+You can use, study, change and share this code, also commercially. If you share a changed version, or let people use one over a network, you must offer them its source code under the same license.
+
+Contributions are welcome and are accepted under the same license.
